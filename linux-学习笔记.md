@@ -9,3 +9,4 @@ less来查看可以按页显示，可以前翻和后翻 用/向后查询，用�
 block大小 1k 2k 4k 
 inode大小 128b   superblock 1024b
 
+
